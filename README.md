@@ -31,6 +31,7 @@ LinkedIn Job Postings dataset on Kaggle, by arshkon (https://www.kaggle.com/data
 - **Profile comparison:** a BI-focused profile returned 10 of 10 BI roles in its top matches. A data-science profile returned 10 of 10 data-science or ML roles.
 - **Title filter:** of the top 10 filtered matches, 9 were BI roles and 1 was a data-science role.
 - **Skill demand:** Excel appears in 14.6% of postings, SQL in 4.2%, Python in 3.8%, and Power BI in 0.9%.
+- 12,650 postings (10.2%) are exact repeats of another posting on title, company and description.
 
 ## Key findings
 
@@ -44,7 +45,7 @@ LinkedIn Job Postings dataset on Kaggle, by arshkon (https://www.kaggle.com/data
 - The profile is a demonstration. A real application would use a candidate's CV text.
 - Matching uses shared keywords. It does not understand meaning, so a skill described in different words would be missed.
 - Results have not been formally evaluated. No precision or accuracy figure is reported yet.
-- Repeated postings are not yet removed.
+- 12,650 postings (10.2%) are repeats and are not yet removed, so some matches appear more than once.
 - The title filter uses titles only, so it can include roles that are not data-focused (for example, "Data Entry").
 
 ## Next steps
